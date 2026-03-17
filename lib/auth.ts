@@ -25,7 +25,7 @@ export async function createToken(user: SessionUser): Promise<string> {
     key,
     new TextEncoder().encode(payload)
   );
-  const sig = btoa(String.fromCharCode(...new Uint8Array(sigBuffer)));
+  const sig = btoa(String.fromCharCode(...Array.from(new Uint8Array(sigBuffer))));
   return `${payload}.${sig}`;
 }
 
