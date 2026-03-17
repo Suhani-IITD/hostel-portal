@@ -1,0 +1,51 @@
+[
+  {
+    "id": "u_house",
+    "entry_no": "house",
+    "password": "house@123",
+    "display_name": "House Secretary",
+    "role": "house_secy"
+  },
+  {
+    "id": "u_mess",
+    "entry_no": "mess_secy",
+    "password": "mess@123",
+    "display_name": "Mess Secretary",
+    "role": "mess_secy"
+  },
+  {
+    "id": "u_maint",
+    "entry_no": "maint_secy",
+    "password": "maint@123",
+    "display_name": "Maint Secretary",
+    "role": "maint_secy"
+  },
+  {
+    "id": "u_sac",
+    "entry_no": "sac_secy",
+    "password": "sac@123",
+    "display_name": "SAC Secretary",
+    "role": "sac_secy"
+  },
+  {
+    "id": "u_r1",
+    "entry_no": "resident_1",
+    "password": "res@123",
+    "display_name": "ChaiBrigade99",
+    "role": "resident"
+  },
+  {
+    "id": "u_r2",
+    "entry_no": "resident_2",
+    "password": "res@123",
+    "display_name": "MidnightMaggi",
+    "role": "resident"
+  },
+  {
+    "id": "u_r3",
+    "entry_no": "resident_3",
+    "password": "res@123",
+    "display_name": "WingWarrior",
+    "role": "resident"
+  }
+]

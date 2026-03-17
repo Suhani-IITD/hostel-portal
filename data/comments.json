@@ -1,0 +1,58 @@
+[
+  {
+    "id": "cm_001",
+    "complaint_id": "c_001",
+    "user_id": "u_r2",
+    "display_name": "MidnightMaggi",
+    "body": "100% agree. The khana quality has been terrible. The sabzi yesterday was just potato in water with no spices whatsoever.",
+    "created_at": "2024-11-20T10:00:00.000Z"
+  },
+  {
+    "id": "cm_002",
+    "complaint_id": "c_001",
+    "user_id": "u_r3",
+    "display_name": "WingWarrior",
+    "body": "Same experience. I've been ordering from outside almost every night now which is expensive. This needs to be fixed ASAP.",
+    "created_at": "2024-11-20T11:30:00.000Z"
+  },
+  {
+    "id": "cm_003",
+    "complaint_id": "c_004",
+    "user_id": "u_r2",
+    "display_name": "MidnightMaggi",
+    "body": "I slipped near room 215 yesterday evening. This is a real safety issue. Please escalate this.",
+    "created_at": "2024-11-20T19:00:00.000Z"
+  },
+  {
+    "id": "cm_004",
+    "complaint_id": "c_004",
+    "user_id": "u_r3",
+    "display_name": "WingWarrior",
+    "body": "The ceiling is dripping directly onto the carpet now. Can someone put a bucket or something in the meantime?",
+    "created_at": "2024-11-21T08:00:00.000Z"
+  },
+  {
+    "id": "cm_005",
+    "complaint_id": "c_006",
+    "user_id": "u_r1",
+    "display_name": "ChaiBrigade99",
+    "body": "Can someone contact the network office directly? This is affecting online exam submissions too.",
+    "created_at": "2024-11-21T09:00:00.000Z"
+  },
+  {
+    "id": "cm_006",
+    "complaint_id": "c_008",
+    "user_id": "u_r1",
+    "display_name": "ChaiBrigade99",
+    "body": "A simple Google sheet with 1 hour slots would work. Someone just needs to put it on the notice board.",
+    "created_at": "2024-11-19T16:00:00.000Z"
+  },
+  {
+    "id": "cm_007",
+    "complaint_id": "c_009",
+    "user_id": "u_r1",
+    "display_name": "ChaiBrigade99",
+    "body": "The shuttle cock tubes are all empty too. Even if the rackets worked we have no shuttle cocks.",
+    "created_at": "2024-11-18T14:00:00.000Z"
+  }
+]

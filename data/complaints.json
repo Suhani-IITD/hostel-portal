@@ -1,0 +1,171 @@
+[
+  {
+    "id": "c_001",
+    "user_id": "u_r1",
+    "vertical": "mess",
+    "header": "Food quality has drastically degraded this month",
+    "description": "The dal served in the evenings has been watery for the past two weeks. Sabzi portions have reduced and there is rarely any protein option at dinner. We pay a lot for the mess and this quality is unacceptable.",
+    "severity": "high",
+    "status": "duplicate",
+    "upvotes": 14,
+    "upvoted_by": [
+      "u_r2",
+      "u_r3"
+    ],
+    "admin_comment": "kuch bhi",
+    "admin_updated_at": "2026-03-17T20:48:46.657Z",
+    "created_at": "2024-11-20T08:30:00.000Z",
+    "updated_at": "2026-03-17T20:48:46.657Z"
+  },
+  {
+    "id": "c_002",
+    "user_id": "u_r2",
+    "vertical": "mess",
+    "header": "No vegetarian protein options on weekdays",
+    "description": "Paneer and soy are almost absent from weekday menus. The only protein available is egg which excludes vegetarians. Please include at least one vegetarian protein per meal.",
+    "severity": "medium",
+    "status": "resolved",
+    "upvotes": 8,
+    "upvoted_by": [
+      "u_r1"
+    ],
+    "admin_comment": "ho gaya",
+    "admin_updated_at": "2026-03-17T20:27:30.158Z",
+    "created_at": "2024-11-19T10:00:00.000Z",
+    "updated_at": "2026-03-17T20:27:30.159Z"
+  },
+  {
+    "id": "c_003",
+    "user_id": "u_r3",
+    "vertical": "mess",
+    "header": "Mess closes at 9pm on weekends, too early",
+    "description": "On weekends many students return late from outings or have late study sessions. The mess shutting at 9pm leaves no dinner option. Can timings be extended to 10pm on Sat and Sun?",
+    "severity": "low",
+    "status": "open",
+    "upvotes": 5,
+    "upvoted_by": [],
+    "admin_comment": null,
+    "admin_updated_at": null,
+    "created_at": "2024-11-18T20:00:00.000Z",
+    "updated_at": "2024-11-18T20:00:00.000Z"
+  },
+  {
+    "id": "c_004",
+    "user_id": "u_r1",
+    "vertical": "maintenance",
+    "header": "Severe water leakage in West Wing 2nd floor corridor",
+    "description": "Water is seeping from the ceiling near Room 214-216 corridor whenever it rains. The floor gets slippery and is a serious safety hazard. The wall paint is also peeling. This has been ongoing for 3 days now.",
+    "severity": "critical",
+    "status": "in_progress",
+    "upvotes": 22,
+    "upvoted_by": [
+      "u_r2",
+      "u_r3",
+      "u_r1"
+    ],
+    "admin_comment": "Plumber team has been dispatched. Temporary waterproofing done on 22 Nov. Permanent fix scheduled for 25 Nov.",
+    "admin_updated_at": "2024-11-22T11:00:00.000Z",
+    "created_at": "2024-11-20T09:15:00.000Z",
+    "updated_at": "2026-03-17T21:02:41.359Z"
+  },
+  {
+    "id": "c_005",
+    "user_id": "u_r2",
+    "vertical": "maintenance",
+    "header": "Ceiling fan broken in Room 204 for over a week",
+    "description": "The ceiling fan in Room 204 stopped working on 14th November. Despite a complaint to the guard, no repair has happened. It is getting very hot at night. Please fix urgently.",
+    "severity": "high",
+    "status": "resolved",
+    "upvotes": 3,
+    "upvoted_by": [],
+    "admin_comment": "Fan replaced on 23 Nov. Resident confirmed it is working.",
+    "admin_updated_at": "2024-11-23T16:30:00.000Z",
+    "created_at": "2024-11-15T18:00:00.000Z",
+    "updated_at": "2024-11-23T16:30:00.000Z"
+  },
+  {
+    "id": "c_006",
+    "user_id": "u_r3",
+    "vertical": "maintenance",
+    "header": "WiFi router down in Block B since Monday",
+    "description": "The router covering rooms 301-320 in Block B has not been working since Monday morning. We are using mobile data for everything including online classes which is eating our data plans.",
+    "severity": "high",
+    "status": "open",
+    "upvotes": 17,
+    "upvoted_by": [
+      "u_r1",
+      "u_r2"
+    ],
+    "admin_comment": null,
+    "admin_updated_at": null,
+    "created_at": "2024-11-21T07:00:00.000Z",
+    "updated_at": "2024-11-21T07:00:00.000Z"
+  },
+  {
+    "id": "c_007",
+    "user_id": "u_r1",
+    "vertical": "maintenance",
+    "header": "Common bathroom light flickering on Ground floor",
+    "description": "The tube light in the ground floor common bathroom has been flickering for 4 days. It makes taking a shower uncomfortable at night. Please replace the tube light or the starter.",
+    "severity": "medium",
+    "status": "resolved",
+    "upvotes": 2,
+    "upvoted_by": [],
+    "admin_comment": "Starter replaced on 21 Nov. Issue resolved.",
+    "admin_updated_at": "2024-11-21T09:00:00.000Z",
+    "created_at": "2024-11-17T22:00:00.000Z",
+    "updated_at": "2024-11-21T09:00:00.000Z"
+  },
+  {
+    "id": "c_008",
+    "user_id": "u_r2",
+    "vertical": "sac",
+    "header": "No system for booking the music room",
+    "description": "The music room is always occupied when I try to go. There is no booking system, people just show up and sometimes there are arguments about who gets to use it. Can we set up a proper slot booking?",
+    "severity": "low",
+    "status": "open",
+    "upvotes": 9,
+    "upvoted_by": [
+      "u_r3"
+    ],
+    "admin_comment": null,
+    "admin_updated_at": null,
+    "created_at": "2024-11-19T15:00:00.000Z",
+    "updated_at": "2024-11-19T15:00:00.000Z"
+  },
+  {
+    "id": "c_009",
+    "user_id": "u_r3",
+    "vertical": "sac",
+    "header": "Sports equipment is outdated and unusable",
+    "description": "The badminton rackets have broken strings, the carrom board is damaged, and the cricket bat handle is loose. Last year's budget was supposedly allocated for new equipment but nothing has arrived yet.",
+    "severity": "medium",
+    "status": "in_progress",
+    "upvotes": 11,
+    "upvoted_by": [
+      "u_r1",
+      "u_r2"
+    ],
+    "admin_comment": "Procurement order placed for new badminton set and carrom board. Expected delivery by 30 Nov.",
+    "admin_updated_at": "2024-11-22T10:00:00.000Z",
+    "created_at": "2024-11-18T12:00:00.000Z",
+    "updated_at": "2024-11-22T10:00:00.000Z"
+  },
+  {
+    "id": "c_010",
+    "user_id": "u_r1",
+    "vertical": "sac",
+    "header": "Gym is dangerously overcrowded during evening hours",
+    "description": "Between 6-8pm the gym has sometimes 25+ people for a space meant for maybe 10. Equipment is always in use, there's no ventilation, and it feels unsafe. Can we introduce a time-slot or cap system?",
+    "severity": "medium",
+    "status": "open",
+    "upvotes": 7,
+    "upvoted_by": [
+      "u_r2"
+    ],
+    "admin_comment": null,
+    "admin_updated_at": null,
+    "created_at": "2024-11-20T21:00:00.000Z",
+    "updated_at": "2024-11-20T21:00:00.000Z"
+  }
+]
