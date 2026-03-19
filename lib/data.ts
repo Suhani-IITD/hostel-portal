@@ -3,18 +3,41 @@
 // In production, replace these functions with Supabase queries.
 import * as fs from "fs";
 import * as path from "path";
+import * as os from "os";
 import { User, Complaint, Comment } from "./types";
 
-const DATA_DIR = path.join(process.cwd(), "data");
+const BASE_DATA_DIR = path.join(process.cwd(), "data");
+const WORKING_DATA_DIR = process.env.NODE_ENV === "production" 
+  ? os.tmpdir() 
+  : BASE_DATA_DIR;
+
+/**
+ * Ensures the JSON file exists in the working directory.
+ * In production (serverless), it copies the initial data from the project root 
+ * to the writable /tmp directory if it's not already there.
+ */
+function getFilePath(filename: string): string {
+  const workingPath = path.join(WORKING_DATA_DIR, filename);
+  
+  if (process.env.NODE_ENV === "production" && !fs.existsSync(workingPath)) {
+    const basePath = path.join(BASE_DATA_DIR, filename);
+    if (fs.existsSync(basePath)) {
+      fs.copyFileSync(basePath, workingPath);
+    }
+  }
+  return workingPath;
+}
 
 function readJSON<T>(filename: string): T {
-  const raw = fs.readFileSync(path.join(DATA_DIR, filename), "utf-8");
+  const filePath = getFilePath(filename);
+  const raw = fs.readFileSync(filePath, "utf-8");
   return JSON.parse(raw) as T;
 }
 
 function writeJSON<T>(filename: string, data: T): void {
+  const filePath = getFilePath(filename);
   fs.writeFileSync(
-    path.join(DATA_DIR, filename),
+    filePath,
     JSON.stringify(data, null, 2),
     "utf-8"
   );
